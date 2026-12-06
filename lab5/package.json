@@ -1,0 +1,11 @@
+{
+    "name": "titan-nutrition-lab5",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "start": "mock-json-server data.json --port=8000"
+    },
+    "devDependencies": {
+        "mock-json-server": "1.3.6"
+    }
+}

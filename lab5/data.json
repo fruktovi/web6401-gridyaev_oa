@@ -1,0 +1,33 @@
+{
+    "/products": {
+        "get": {
+            "data": [
+                {
+                    "name": "Whey Protein",
+                    "description": "Сывороточный протеин",
+                    "price": 2490
+                },
+                {
+                    "name": "Creatine",
+                    "description": "Креатин моногидрат",
+                    "price": 1190
+                },
+                {
+                    "name": "Vitamin Complex",
+                    "description": "Комплекс витаминов",
+                    "price": 890
+                },
+                {
+                    "name": "Shaker",
+                    "description": "Шейкер для напитков",
+                    "price": 590
+                }
+            ]
+        }
+    },
+    "/feedback": {
+        "post": {
+            "message": "Данные формы успешно отправлены."
+        }
+    }
+}
